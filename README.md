@@ -44,7 +44,7 @@ discord-twitter-tracker/
 
 ## 🚀 Cara Instalasi
 
-### 1. Clone atau download project ini
+### Clone atau download project ini
 
 ```bash
 git clone https://github.com/imaduddin007/discord-twitter-tracker.git
